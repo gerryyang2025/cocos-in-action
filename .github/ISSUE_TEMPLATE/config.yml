@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Cocos Creator 官方文档
+    url: https://docs.cocos.com/creator/3.8/manual/zh/
+    about: 如果问题属于上游文档原文或官方产品能力，请先参考官方资料。
+  - name: Cocos 官方文档仓库
+    url: https://github.com/cocos/cocos-docs
+    about: 如果问题直接来自上游文档源文件，也可以同步核对上游仓库。
