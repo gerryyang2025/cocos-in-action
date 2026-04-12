@@ -2,7 +2,9 @@
 
 一个面向 Cocos Creator 3.8 学习、实践与资料沉淀的仓库。
 
-当前仓库以官方文档参考、工程化规范和后续示例扩展为主，适合作为个人学习记录，也适合作为团队内部的 Cocos 起步模板。
+当前仓库以官方文档参考、工程化规范和可运行示例为主，适合作为个人学习记录，也适合作为团队内部的 Cocos 起步模板。
+
+目前仓库已经落地了一个可玩的 `demo_2d` 示例，并补充了一个无需安装 Cocos Creator 的 `web-preview` 纯网页预览版。
 
 ## 项目目标
 
@@ -14,6 +16,10 @@
 ## 仓库结构
 
 - `README.md`：项目说明与使用入口
+- `docs/`：设计稿、任务拆分与实现说明
+- `docs/demo_2d/`：`demo_2d` 的设计文档、任务清单与 `web-preview` 原理说明
+- `demo_2d/`：基于 Cocos Creator 3.8 的 2D 可玩 demo 工程
+- `demo_2d/web-preview/`：`demo_2d` 的纯静态网页预览版
 - `cocos-docs-master/`：Cocos Creator 文档参考目录
 - `.github/`：Issue 模板、PR 模板、CI 工作流、依赖更新配置
 - `CONTRIBUTING.md`：贡献指南
@@ -21,6 +27,28 @@
 - `SECURITY.md`：安全问题提交流程
 - `CHANGELOG.md`：变更记录
 - `NOTICE.md`：第三方内容与版权说明
+
+## 当前示例
+
+### demo_2d
+
+`demo_2d` 是一个“霓虹屋顶试跑”主题的 2D 跳跃 demo，当前已实现：
+
+- 开始菜单
+- HUD 步数与最高分
+- 随机道路生成
+- 单步 / 双步跳跃
+- 世界横向跟随
+- 失败结算与重开
+- 触摸输入适配
+
+相关入口：
+
+- 设计文档：[docs/demo_2d/README.md](docs/demo_2d/README.md)
+- 实现清单：[docs/demo_2d/TASKS.md](docs/demo_2d/TASKS.md)
+- `web-preview` 原理说明：[docs/demo_2d/WEB_PREVIEW.md](docs/demo_2d/WEB_PREVIEW.md)
+- 工程说明：[demo_2d/README.md](demo_2d/README.md)
+- 网页预览版说明：[demo_2d/web-preview/README.md](demo_2d/web-preview/README.md)
 
 ## 快速开始
 
@@ -33,7 +61,7 @@ git clone https://github.com/gerryyang2025/cocos-in-action.git
 cd cocos-in-action
 ```
 
-2. 安装文档依赖
+2. 如果你要本地查看文档站点，安装文档依赖
 
 ```bash
 cd cocos-docs-master
@@ -51,6 +79,21 @@ npm run docs:dev
 ```bash
 npm run docs:build
 ```
+
+### 打开 demo_2d Cocos 工程
+
+1. 打开 Cocos Dashboard
+2. 选择 **导入项目**
+3. 选中仓库下的 `demo_2d/` 目录
+4. 使用 Cocos Creator `3.8.x` 打开
+
+### 在没有 Cocos Creator 时预览 demo_2d
+
+可以直接使用 `web-preview`：
+
+1. 打开 [demo_2d/web-preview/index.html](demo_2d/web-preview/index.html)
+2. 或进入 `demo_2d/web-preview/` 后执行 `python3 -m http.server 8080`
+3. 然后访问 `http://127.0.0.1:8080/`
 
 ## 协作方式
 
